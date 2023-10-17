@@ -4,8 +4,8 @@ Welcome to the Hoggy-Bot Docs!
 
 # Table of contents
 
-- [🤖 About Me](https://github.com/Ninja-69/Hoggy-Bot/wiki/Admin)
-- [📘 Commands](commands/README.md)
+- [🤖 About Me](https://github.com/Ninja-69/Hoggy-Bot/blob/fixed/README.md)
+- [📘 Commands](https://github.com/Ninja-69/Hoggy-Bot/wiki)
   - [⚙ Admin](https://github.com/Ninja-69/Hoggy-Bot/wiki/Admin)
   - [🔞 Anime](https://github.com/Ninja-69/Hoggy-Bot/wiki/Anime)
   - [🪙 Economy](https://github.com/Ninja-69/Hoggy-Bot/wiki/Economy)
