@@ -6,6 +6,6 @@ description: 3 command
 
 | Command                      | Slash | Description                |
 | ---------------------------- | ----- | -------------------------- |
-| **!eval \<script>**          | NA    | evaluates something        |
-| **!leaveserver \<serverId>** | NA    | leave a server             |
-| **!listservers \[match]**    | NA    | lists all/matching servers |
+| **h!eval \<script>**          | NA    | evaluates something        |
+| **h!leaveserver \<serverId>** | NA    | leave a server             |
+| **h!listservers \[match]**    | NA    | lists all/matching servers |
