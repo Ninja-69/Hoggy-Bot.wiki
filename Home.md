@@ -11,7 +11,7 @@ Welcome to the Hoggy-Bot Docs!
   - [🪙 Economy](https://github.com/Ninja-69/Hoggy-Bot/wiki/Economy)
   - [😂 Fun](https://github.com/Ninja-69/Hoggy-Bot/wiki/Fun)
   - [🎉 Giveaways](https://github.com/Ninja-69/Hoggy-Bot/wiki/Giveaways)
-    [🪧 Information](https://github.com/Ninja-69/Hoggy-Bot/wiki/Information)
+  - [🪧 Information](https://github.com/Ninja-69/Hoggy-Bot/wiki/Information)
   - [📨 Invites](https://github.com/Ninja-69/Hoggy-Bot/wiki/Invites)
   - [🔨 Moderation](https://github.com/Ninja-69/Hoggy-Bot/wiki/Moderation)
   - [🎵 Music](https://github.com/Ninja-69/Hoggy-Bot/wiki/Music)
