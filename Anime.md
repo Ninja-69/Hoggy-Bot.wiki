@@ -7,7 +7,7 @@ description: 10 commands
 ### Reactions
 
 - **Description**: anime reactions
-- **Command Usage**: `!anime <reaction>`
+- **Command Usage**: `h!anime <reaction>`
 - **Slash Usage**: `/anime`
 - **Cooldown**: 5 seconds
 
