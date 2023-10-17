@@ -16,7 +16,7 @@ Welcome to the Hoggy-Bot Docs!
   - [🔨 Moderation](https://github.com/Ninja-69/Hoggy-Bot/wiki/Moderation)
   - [🎵 Music](https://github.com/Ninja-69/Hoggy-Bot/wiki/Music)
   - [🔏 Owner](https://github.com/Ninja-69/Hoggy-Bot/wiki/Owner)
-  - [🧑 Social](https://github.com/Ninja-69/Hoggy-Bot/wiki/Social
+  - [🧑 Social](https://github.com/Ninja-69/Hoggy-Bot/wiki/Social)
   - [📈 Stats](https://github.com/Ninja-69/Hoggy-Bot/wiki/Stats)
   - [🛠 Utility](https://github.com/Ninja-69/Hoggy-Bot/wiki/Utility)
 - [🗒 Contexts](..)
